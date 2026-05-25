@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Apex MotoParts</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" integrity="sha512-dPXYcDub/aeb08c63jRq/k6GaKccl256JQy/AnOq7CAnEZ9FzSL9wSbcZkMp4R26vBsMLFYH4kQ67/bbV8XaCQ==" crossorigin="anonymous">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top" aria-label="Main Navigation">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-gear-wide-connected"></i> APEX SUKU CADANG
+            </a>
+            
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <form class="d-flex mx-lg-4 my-3 my-lg-0 flex-grow-1 search-form" role="search">
+                    <div class="input-group">
+                        <input type="search" class="form-control" placeholder="Cari suku cadang, merek, atau model motor..." aria-label="Search">
+                        <button class="btn btn-yellow px-3" type="button" aria-label="Search button">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </div>
+                </form>
+
+                <ul class="navbar-nav mb-2 mb-lg-0 align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="products.html">Produk</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">Tentang Kami</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Kontak</a>
+                    </li>
+                    <li class="nav-item ms-lg-4 mt-3 mt-lg-0">
+                        <button class="btn-cart" aria-label="Shopping Cart">
+                            <i class="bi bi-cart4"></i>
+                            <span class="badge bg-white cart-badge">0</span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <div class="page-header text-center">
+        <div class="container">
+            <h1 class="display-4 text-white">SEMUA SUKU CADANG</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center mb-0">
+                    <li class="breadcrumb-item"><a href="index.html">Beranda</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Produk</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <!-- CATALOG SECTION -->
+    <section class="section-padding pt-5 mb-5">
+        <div class="container">
+            <div class="row g-4">
+                
+                <!-- SIDEBAR FILTERS -->
+                <div class="col-lg-3">
+                    <div class="sidebar-widget">
+                        <h4 class="widget-title text-white">Kategori</h4>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="cat1" checked>
+                            <label class="form-check-label text-white" for="cat1">Suku Cadang Mesin (24)</label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="cat2" checked>
+                            <label class="form-check-label text-white" for="cat2">Sistem Pengereman (18)</label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="cat3">
+                            <label class="form-check-label" for="cat3">Suspensi (12)</label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="cat4">
+                            <label class="form-check-label" for="cat4">Ban & Velg (30)</label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="cat5">
+                            <label class="form-check-label" for="cat5">Kelistrikan (15)</label>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-widget">
+                        <h4 class="widget-title text-white">Merek Motor</h4>
+                        <select class="form-select mb-3">
+                            <option selected>Semua Merek</option>
+                            <option value="1">Honda</option>
+                            <option value="2">Yamaha</option>
+                            <option value="3">Kawasaki</option>
+                            <option value="4">Suzuki</option>
+                            <option value="5">Ducati</option>
+                        </select>
+                    </div>
+
+                    <div class="sidebar-widget">
+                        <h4 class="widget-title text-white">Rentang Harga</h4>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="radio" name="price" id="price1" checked>
+                            <label class="form-check-label text-white" for="price1">Semua Harga</label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="radio" name="price" id="price2">
+                            <label class="form-check-label" for="price2">Di Bawah Rp 500.000</label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="radio" name="price" id="price3">
+                            <label class="form-check-label" for="price3">Rp 500.000 - Rp 2.000.000</label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="radio" name="price" id="price4">
+                            <label class="form-check-label" for="price4">Di Atas Rp 2.000.000</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MAIN GRID -->
+                <div class="col-lg-9">
+                    <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-4 pb-3 border-bottom border-dark">
+                        <span class="text-light mb-2 mb-md-0">Menampilkan 1-6 dari 42 hasil</span>
+                        <div class="d-flex align-items-center">
+                            <label for="sortBy" class="text-white me-2 text-nowrap">Urutkan:</label>
+                            <select id="sortBy" class="form-select form-select-sm" style="width: 200px;">
+                                <option value="relevance">Relevansi</option>
+                                <option value="newest">Baru Tiba</option>
+                                <option value="price-low">Harga: Rendah ke Tinggi</option>
+                                <option value="price-high">Harga: Tinggi ke Rendah</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="row g-4">
+                        <!-- Product 1 -->
+                        <div class="col-md-6 col-xl-4">
+                            <div class="product-card">
+                                <div class="product-img-wrapper">
+                                    <span class="product-badge">HOT</span>
+                                    <img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Ceramic Brake Pads">
+                                </div>
+                                <div class="product-body">
+                                    <span class="product-category">Sistem Pengereman</span>
+                                    <h3 class="product-title"><a href="detail.html" class="text-white text-decoration-none stretched-link">Kampas Rem Keramik Brembo Depan/Belakang</a></h3>
+                                    <div class="product-rating">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-half"></i>
+                                        <span class="text-light ms-1">(128)</span>
+                                    </div>
+                                    <div class="product-footer">
+                                        <div class="product-price">Rp 650.000</div>
+                                        <button class="btn btn-yellow btn-sm add-to-cart position-relative z-3">
+                                            <i class="bi bi-cart-plus fs-5"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 2 -->
+                        <div class="col-md-6 col-xl-4">
+                            <div class="product-card">
+                                <div class="product-img-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3c87?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Racing Exhaust System">
+                                </div>
+                                <div class="product-body">
+                                    <span class="product-category">Suku Cadang Mesin</span>
+                                    <h3 class="product-title"><a href="detail.html" class="text-white text-decoration-none stretched-link">Knalpot Racing Slip-On Akrapovič</a></h3>
+                                    <div class="product-rating">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <span class="text-light ms-1">(89)</span>
+                                    </div>
+                                    <div class="product-footer">
+                                        <div class="product-price">Rp 9.750.000</div>
+                                        <button class="btn btn-yellow btn-sm add-to-cart position-relative z-3">
+                                            <i class="bi bi-cart-plus fs-5"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 3 -->
+                        <div class="col-md-6 col-xl-4">
+                            <div class="product-card">
+                                <div class="product-img-wrapper">
+                                    <span class="product-badge bg-white text-dark border border-dark">NEW</span>
+                                    <img src="https://images.unsplash.com/photo-1599839619722-39751411ea63?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Ohlins Rear Shock Absorber">
+                                </div>
+                                <div class="product-body">
+                                    <span class="product-category">Suspensi</span>
+                                    <h3 class="product-title"><a href="detail.html" class="text-white text-decoration-none stretched-link">Shockbreaker Belakang Öhlins STX 46</a></h3>
+                                    <div class="product-rating">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star"></i>
+                                        <span class="text-light ms-1">(42)</span>
+                                    </div>
+                                    <div class="product-footer">
+                                        <div class="product-price">Rp 13.500.000</div>
+                                        <button class="btn btn-yellow btn-sm add-to-cart position-relative z-3">
+                                            <i class="bi bi-cart-plus fs-5"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 4 -->
+                        <div class="col-md-6 col-xl-4">
+                            <div class="product-card">
+                                <div class="product-img-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1620916297397-a4a5402a3c6c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pirelli Diablo Rosso Tires">
+                                </div>
+                                <div class="product-body">
+                                    <span class="product-category">Ban & Velg</span>
+                                    <h3 class="product-title"><a href="detail.html" class="text-white text-decoration-none stretched-link">Ban Belakang Pirelli Diablo Rosso IV</a></h3>
+                                    <div class="product-rating">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-half"></i>
+                                        <span class="text-light ms-1">(210)</span>
+                                    </div>
+                                    <div class="product-footer">
+                                        <div class="product-price">Rp 2.800.000</div>
+                                        <button class="btn btn-yellow btn-sm add-to-cart position-relative z-3">
+                                            <i class="bi bi-cart-plus fs-5"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 5 -->
+                        <div class="col-md-6 col-xl-4">
+                            <div class="product-card">
+                                <div class="product-img-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Motul Synthetic Oil">
+                                </div>
+                                <div class="product-body">
+                                    <span class="product-category">Suku Cadang Mesin</span>
+                                    <h3 class="product-title"><a href="detail.html" class="text-white text-decoration-none stretched-link">Oli Mesin Motul 300V Factory Line 10W-40</a></h3>
+                                    <div class="product-rating">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <span class="text-light ms-1">(532)</span>
+                                    </div>
+                                    <div class="product-footer">
+                                        <div class="product-price">Rp 375.000</div>
+                                        <button class="btn btn-yellow btn-sm add-to-cart position-relative z-3">
+                                            <i class="bi bi-cart-plus fs-5"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 6 -->
+                        <div class="col-md-6 col-xl-4">
+                            <div class="product-card">
+                                <div class="product-img-wrapper">
+                                    <span class="product-badge bg-danger text-white">SALE</span>
+                                    <img src="https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="DID O-Ring Chain">
+                                </div>
+                                <div class="product-body">
+                                    <span class="product-category">Penggerak</span>
+                                    <h3 class="product-title"><a href="detail.html" class="text-white text-decoration-none stretched-link">Rantai D.I.D 525 VX3 Pro-Street X-Ring</a></h3>
+                                    <div class="product-rating">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-half"></i>
+                                        <span class="text-light ms-1">(115)</span>
+                                    </div>
+                                    <div class="product-footer">
+                                        <div class="product-price"><small class="text-light text-decoration-line-through fs-6 me-1">Rp 1.800.000</small> Rp 1.425.000</div>
+                                        <button class="btn btn-yellow btn-sm add-to-cart position-relative z-3">
+                                            <i class="bi bi-cart-plus fs-5"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div> <!-- End Grid -->
+
+                    <!-- Pagination -->
+                    <nav aria-label="Page navigation" class="mt-5">
+                        <ul class="pagination justify-content-center" data-bs-theme="dark">
+                            <li class="page-item disabled">
+                                <a class="page-link border-dark bg-transparent text-light" href="#" tabindex="-1">Sblm</a>
+                            </li>
+                            <li class="page-item active"><a class="page-link bg-yellow border-yellow text-dark fw-bold" href="#">1</a></li>
+                            <li class="page-item"><a class="page-link border-dark bg-transparent text-white" href="#">2</a></li>
+                            <li class="page-item"><a class="page-link border-dark bg-transparent text-white" href="#">3</a></li>
+                            <li class="page-item">
+                                <a class="page-link border-dark bg-transparent text-yellow" href="#">Lanjut</a>
+                            </li>
+                        </ul>
+                    </nav>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <a href="index.html" class="footer-brand">
+                        <i class="bi bi-gear-wide-connected"></i> APEX SUKU CADANG
+                    </a>
+                    <p class="text-light pe-lg-4 mt-3">
+                        Tujuan utama untuk suku cadang motor premium dan peningkatan performa. Kami menyediakan komponen autentik berkualitas tinggi untuk pengendara sejati.
+                    </p>
+                    <div class="social-icons mt-4">
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-6 col-lg-2">
+                    <h5 class="footer-heading">Katalog</h5>
+                    <ul class="footer-links">
+                        <li><a href="products.html">Suku Cadang Mesin</a></li>
+                        <li><a href="products.html">Suspensi</a></li>
+                        <li><a href="products.html">Sistem Knalpot</a></li>
+                        <li><a href="products.html">Sistem Pengereman</a></li>
+                        <li><a href="products.html">Ban & Velg</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-6 col-lg-2">
+                    <h5 class="footer-heading">Perusahaan</h5>
+                    <ul class="footer-links">
+                        <li><a href="about.html">Tentang Kami</a></li>
+                        <li><a href="contact.html">Hubungi Kami</a></li>
+                        <li><a href="#">Kebijakan Pengiriman</a></li>
+                        <li><a href="#">Pengembalian Dana</a></li>
+                        <li><a href="#">Syarat dan Ketentuan</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-4">
+                    <h5 class="footer-heading">Buletin</h5>
+                    <p class="text-light">Berlangganan untuk menerima pembaruan tentang kedatangan baru, penawaran khusus, dan tips berkendara.</p>
+                    <form class="d-flex mt-3">
+                        <input type="email" class="form-control border-dark" placeholder="Alamat email Anda" aria-label="Email">
+                        <button class="btn btn-yellow" type="button">BERLANGGANAN</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="copyright text-center text-md-start d-md-flex justify-content-between align-items-center">
+                <p class="mb-0">&copy; 2026 Apex Suku Cadang Motor. Hak cipta dilindungi undang-undang.</p>
+                <div class="mt-3 mt-md-0 d-flex gap-3 text-light">
+                    <i class="bi bi-cc-visa fs-3" title="Visa"></i>
+                    <i class="bi bi-cc-mastercard fs-3" title="Mastercard"></i>
+                    <i class="bi bi-cc-paypal fs-3" title="PayPal"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
